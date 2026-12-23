@@ -1,0 +1,15 @@
+{ "photos": [
+  { "name": "step-and", "master": "step-and", "ratio": "902:1787", "width": 460, "widths": [160, 300, 460], "alpha": true, "pad": 0, "quality": 55 },
+  { "name": "step-one", "master": "step-one", "ratio": "1565:1892", "width": 800, "widths": [260, 480, 800], "alpha": true, "pad": 0, "quality": 52 },
+  { "name": "step-two", "master": "step-two", "ratio": "1413:1922", "width": 900, "widths": [320, 560, 900], "alpha": true, "pad": 0, "quality": 52 },
+  { "name": "step-three", "master": "step-three", "ratio": "976:1840", "width": 800, "widths": [320, 560, 800], "alpha": true, "pad": 0, "quality": 52 },
+  { "name": "turn", "master": "turn", "ratio": "1689:1883", "width": 1600, "widths": [480, 800, 1200, 1600], "alpha": true, "pad": 0, "quality": 52 },
+  { "name": "shoulder", "master": "shoulder", "ratio": "4:5", "width": 1500, "widths": [640, 1000, 1500], "quality": 52 },
+  { "name": "kitchen", "master": "kitchen", "ratio": "5:4", "width": 1500, "widths": [640, 1000, 1500], "position": "south", "quality": 50 },
+  { "name": "record", "master": "record", "ratio": "2048:1360", "width": 2000, "widths": [1000, 1500, 2000], "quality": 52 },
+  { "name": "record-disc", "master": "record", "ratio": "1:1", "width": 1100, "widths": [700, 1100], "position": "east", "quality": 50 },
+  { "name": "studio", "master": "studio", "ratio": "16:9", "width": 2400, "widths": [1000, 1600, 2400], "quality": 50 },
+  { "name": "studio-tall", "master": "studio", "ratio": "4:5", "width": 1100, "widths": [700, 1100], "position": "centre", "quality": 48 },
+  { "name": "shoes", "master": "shoes", "ratio": "16:9", "width": 2400, "widths": [1000, 1600, 2400], "quality": 50 },
+  { "name": "shoes-tall", "master": "shoes", "ratio": "4:5", "width": 1100, "widths": [700, 1100], "position": "centre", "quality": 48 }
+] }

@@ -1,0 +1,71 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Page: a pink wall, a cream floor, black shoes, one red dress */
+  --pink: #f6c9d2;
+  --floor: #fbf3ea;
+  --ink: #1b1418;
+  --paper: var(--floor);
+  --raised: #fffaf4;
+  --soft: #3a2f34; /* reading text */
+  --muted: #6b5a60; /* small text: 4.5:1 or more on --floor and --pink */
+  --line: #e6d8cb;
+  --dark: #1b1418;
+  --on-dark: #fbf3ea;
+  --on-dark-muted: #c3b4b6;
+  --danger: #a3132c;
+
+  --accent: #ce1f3a;
+  --on-accent: #ffffff;
+  --accent-ink: #b01a31;
+  --accent-light: #e87f8f;
+
+  /* Type */
+  --font-display: 'Playfair Variable', 'Playfair Display', Georgia, serif;
+  --font-text: 'Kumbh Sans Variable', 'Avenir Next', system-ui, sans-serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 3.4vw, 3.5rem);
+  --header: 4.5rem;
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --screen: 100svh;
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--floor);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: #dccbbd;
+  --bk-line-strong: #8b777d; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--accent) 8%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--bk-bg);
+  --bk-head-ink: var(--bk-ink);
+  --bk-head-line: transparent;
+  --bk-summary-bg: var(--pink);
+  --bk-summary-ink: var(--ink);
+  --bk-summary-muted: #5a464d;
+  --bk-summary-line: color-mix(in srgb, var(--ink) 18%, transparent);
+  --bk-veil: rgb(27 20 24 / 0.62);
+  --bk-radius: 0px;
+  --bk-radius-lg: 0px;
+  --bk-day-radius: 0px;
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 700;
+  --bk-title-tracking: -0.015em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 600;
+  --bk-label-size: 0.8125rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 34%; /* split layout: the brand pane's width */
+}
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }
